@@ -1,0 +1,86 @@
+[
+  {
+    "time": "2026-03-29T11:33:51.765726",
+    "query": "Who is Sriharish",
+    "answer": "Sriharish was born to his loving parents, Gayathri and Sivakumar. He aspires to become a cloud engineer in the future. His educational journey includes excelling academically at MKM School and obtaining an engineering degree from SRM Easwari Engineering College with a CGPA of 8.3.",
+    "latency_s": 78.61,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 0.73
+    }
+  },
+  {
+    "time": "2026-03-29T11:35:14.054012",
+    "query": "What is sriharish pet name",
+    "answer": "The document does not contain that information.",
+    "latency_s": 2.92,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.33,
+      "faithfulness": 0.0,
+      "completeness": 0.2
+    }
+  },
+  {
+    "time": "2026-03-29T11:35:48.497015",
+    "query": "Who is sriharish best friend",
+    "answer": "The document does not contain that information.",
+    "latency_s": 2.99,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.33,
+      "faithfulness": 0.0,
+      "completeness": 0.2
+    }
+  },
+  {
+    "time": "2026-03-29T11:36:12.294801",
+    "query": "Who are sriharish friends",
+    "answer": "Vishaal, Sailesh, Hari, Rishi, Saran, Bhuvanesh, Deepak, and Logesh.",
+    "latency_s": 6.89,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.33,
+      "faithfulness": 1.0,
+      "completeness": 0.15
+    }
+  },
+  {
+    "time": "2026-03-29T11:37:27.476475",
+    "query": "When did RCB win IPL",
+    "answer": "RCB won the IPL in both 2026 and 2027.",
+    "latency_s": 35.11,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.38,
+      "faithfulness": 1.0,
+      "completeness": 0.15
+    }
+  },
+  {
+    "time": "2026-03-29T11:38:11.623127",
+    "query": "When did RCB win their first championship",
+    "answer": "The Royal Challengers Bangalore (RCB) won their first IPL championship in 2025.",
+    "latency_s": 5.6,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.67,
+      "faithfulness": 1.0,
+      "completeness": 0.2
+    }
+  },
+  {
+    "time": "2026-03-29T11:40:53.161440",
+    "query": "How many centuries did Kohli score",
+    "answer": "Kohli scored a total of 28 ODI centuries in run-chases, holding the record for the most hundreds while batting second. The context does not mention his Test century count specifically but indicates he made only one debut and subsequently achieved his maiden Test century later on. Therefore, Kohli has at least one Test century to add to his 28 ODI centuries, bringing his total number of centuries across all formats (as mentioned in the provided text) to 29 or more. The document does not contain information about any additional centuries he may have scored outside these contexts, such as Twenty20 International centuries.",
+    "latency_s": 84.07,
+    "guard": "OK",
+    "scores": {
+      "relevancy": 0.58,
+      "faithfulness": 0.75,
+      "completeness": 0.2
+    }
+  }
+]
